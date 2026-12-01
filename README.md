@@ -62,6 +62,8 @@
 ## 安装
 
 1. 下载 [`apk/c-language-quiz-v1.0.1.apk`](apk/c-language-quiz-v1.0.1.apk)（145 KB）
+
+> 也可以直接在 [Releases](https://github.com/zbzxqwq/c-language-quiz\README.md/releases) 页面下载最新安装包。
 2. 手机上安装，允许"安装未知来源应用"
 3. 打开即用，**无需联网**
 
